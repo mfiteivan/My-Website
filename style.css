@@ -1,1 +1,15 @@
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+}
 
+.hero-image img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #007bff;
+    box-shadow: 0 0 25px rgba(0, 123, 255, 0.4);
+}
