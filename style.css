@@ -13,3 +13,253 @@
     border: 5px solid #007bff;
     box-shadow: 0 0 25px rgba(0, 123, 255, 0.4);
 }
+
+```css
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081426;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+header {
+    background: #0c1b31;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #18375d;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #1685ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #1685ff;
+}
+
+/* HOME SECTION */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: #1685ff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero h1 span,
+section h2 span {
+    color: #1685ff;
+}
+
+.hero h2 {
+    color: #b7c8dc;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.welcome) {
+    color: #b8c5d6;
+    margin-bottom: 30px;
+}
+
+/* PROFILE IMAGE */
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 35px auto 0;
+}
+
+.hero-image img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #1685ff;
+    box-shadow: 0 0 30px rgba(22, 133, 255, 0.35);
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background: #1685ff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0063cc;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 1px solid #1685ff;
+}
+
+/* GENERAL SECTIONS */
+section:not(.hero) {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+section:not(.hero) > p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #b8c5d6;
+}
+
+/* SKILLS */
+.skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.skill-card,
+.project-card,
+.education-card {
+    background: #10233d;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #1c3b60;
+    transition: 0.3s;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.education-card:hover {
+    transform: translateY(-7px);
+    border-color: #1685ff;
+}
+
+.skill-card h3,
+.project-card h3,
+.education-card h3 {
+    color: #1685ff;
+    margin-bottom: 12px;
+}
+
+/* EDUCATION */
+.education-card {
+    max-width: 550px;
+    margin: auto;
+}
+
+.education-card p {
+    color: #b8c5d6;
+}
+
+/* CONTACT */
+#contact p {
+    margin-bottom: 12px;
+}
+
+/* FOOTER */
+footer {
+    background: #050e1b;
+    padding: 25px;
+    text-align: center;
+    color: #9aabc0;
+    border-top: 1px solid #18375d;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .hero-image img {
+        width: 180px;
+        height: 180px;
+    }
+
+    section:not(.hero) {
+        padding: 55px 6%;
+    }
+}
+```
